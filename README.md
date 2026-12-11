@@ -18,11 +18,11 @@ Check out my organization, https://github.com/mickeygoussetorg, to see all my de
 📺 Latest YouTube Videos
 
 <!-- YOUTUBE-VIDEOS-LIST:START -->
+- [GitHub Copilot Fusion Explained: How It Picks the Right AI Models for You](https://www.youtube.com/watch?v=XpIESuB-8cc)
 - [Build and Share a GitHub Copilot Plugin in VS Code](https://www.youtube.com/watch?v=Pupit_4h2gA)
 - [Day 0 of GitHub Universe - making sure everything is ready #github](https://www.youtube.com/shorts/Ma8sFgR5wyc)
 - [Quick universe update and Todd has destroyed his box #cats #github #universe  #programming](https://www.youtube.com/shorts/mKrfnGT-JqA)
 - [Changed a file, but your workflow didn’t run? Check this. #GitHubActions #DevOps #Shorts #devops](https://www.youtube.com/shorts/kLm2CQXpeCU)
-- [Yeah it’s me talking again cause I ran out of time to make a video — oh Todd is here too #cats](https://www.youtube.com/shorts/0ZRtMUfsDPE)
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 
 
